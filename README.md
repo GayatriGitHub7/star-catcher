@@ -4,7 +4,9 @@ A small browser game: move the basket to catch falling stars and dodge the meteo
 
 ## Play
 
-Open `index.html` in any modern browser.
+**Play online:** https://gayatrigithub7.github.io/star-catcher/
+
+Or open `index.html` in any modern browser.
 
 ## Controls
 
